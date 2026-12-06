@@ -10,7 +10,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 ROOT = Path(__file__).resolve().parent
-FEATURES = ["tenure_months", "monthly_spend", "support_tickets", "late_payments", "promo_used"]
+FEATURES = ["tenure_months", "monthly_spend", "support_tickets", "promo_used"]
 def main():
   parser = argparse.ArgumentParser()
   parser.add_argument("--random-state", type=int, default=42)
