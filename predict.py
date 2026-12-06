@@ -4,7 +4,7 @@ from pathlib import Path
 import joblib
 import pandas as pd
 MODEL = Path(__file__).resolve().parent / "model" / "model.joblib"
-def score(csv_path)
+def score(csv_path):
   model = joblib.load(MODEL)
   def = pd.read_csv(csv_path)
   scores = model.predict_proba(df[model.feature_names_in_])[:, 1]
