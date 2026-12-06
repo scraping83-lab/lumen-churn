@@ -1,7 +1,7 @@
 import json
 import subprocess
 import sys
-from pathlib import path
+from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 THRESHOLDS = {"recall": 0.65, "accuracy":0.80, "f1": 0.55}
 def test_metrics_clear_the_floors():
