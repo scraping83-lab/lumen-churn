@@ -21,10 +21,7 @@ jobs:
       - name: Train and evaluate
         run: python train.py --random-state 42
       - name: Metrics must clear the floors
-        run: pytest tests/test_model.py -q
-      - name: Score a sample batch
-        run: |
-          python predict.py tests/sample_customers.csv
+        run: pytest -q
       - name: Summary
         if: always()
         run: |
@@ -38,7 +35,6 @@ jobs:
           path: |
             model/model.joblib
             model/metrics.json
-
   publish:
     needs: train
     if: github.event_name == 'push'
