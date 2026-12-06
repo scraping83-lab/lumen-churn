@@ -13,5 +13,5 @@ def score(csv_path):
   return out
 
 if __name__ == "__main__":
-  print(score(sys.argv[1].to_string(index_False))
+  print(score(sys.argv[1]).to_string(index_False))
         
