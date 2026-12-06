@@ -1,8 +1,8 @@
-""" Train the chrun model and write model/model.joblib plus model/metrics.json."""
+""" Train the churn model and write model/model.joblib plus model/metrics.json."""
 import argparse
 import json 
 from pathlib import Path
-from joblib
+import joblib
 import pandas as pd
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
@@ -10,7 +10,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 ROOT = Path(__file__).resolve().parent
-FEATURES = ["tenure_months", "monthly_spen", "support_tickets", "late_payments", "promo_used"]
+FEATURES = ["tenure_months", "monthly_spend", "support_tickets", "late_payments", "promo_used"]
 def main():
   parser = argparse.ArgumentParser()
   parser.add_argument("--random-state", type=int, default=42)
